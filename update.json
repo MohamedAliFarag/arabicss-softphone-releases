@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.1",
-    "url":  "https://github.com/MohamedAliFarag/arabicss-softphone-releases/releases/download/v1.1.1/ArabicssSoftphone_Setup_1.1.1.exe",
-    "sha256":  "0a8744f33e3baf8575956327284fc82df2b280a51fe516d305528542b5b131ae",
-    "notes_en":  "Test update: checks that automatic updates work. No other changes.",
-    "notes_ar":  "تحديث تجريبي: للتأكد من أن التحديث التلقائي يعمل. لا توجد تغييرات أخرى.",
-    "mandatory":  false
+  "version": "1.1.0",
+  "url": "",
+  "sha256": "",
+  "notes_en": "",
+  "notes_ar": "",
+  "mandatory": false
 }
