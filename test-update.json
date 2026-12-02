@@ -1,8 +1,8 @@
 {
-  "version": "9.9.9",
+  "version": "1.2.0",
   "url": "https://raw.githubusercontent.com/MohamedAliFarag/arabicss-softphone-releases/main/index.html",
   "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-  "notes_en": "Test feed used to check the updater. Not a real version.",
-  "notes_ar": "ملف تجربة لاختبار التحديث. ليس إصداراً حقيقياً.",
+  "notes_en": "Faster call pick-up and small fixes.",
+  "notes_ar": "رد أسرع على المكالمات وتحسينات صغيرة.",
   "mandatory": false
 }
