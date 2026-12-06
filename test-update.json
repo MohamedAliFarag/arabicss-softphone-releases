@@ -1,7 +1,7 @@
 {
     "version":  "1.1.1",
     "url":  "https://github.com/MohamedAliFarag/arabicss-softphone-releases/releases/download/v1.1.1/ArabicssSoftphone_Setup_1.1.1.exe",
-    "sha256":  "9d39d2d5380a54d21de4fe20817e60d8676d6c5227ec2f3f02c5a85bbec44ef7",
+    "sha256":  "3a8a2aa2319024a74104e7731374f113330c43f492ee6b46dc23a1c64bc013b7",
     "notes_en":  "Only one call at a time; Mute sound and Speaker buttons; sound and microphone test; real ring time for dialed calls; History keeps the last 5 days and saves faster; offline reminder every minute.",
     "notes_ar":  "مكالمة واحدة فقط في نفس الوقت؛ زرا كتم الصوت ومكبر الصوت؛ اختبار الصوت والميكروفون؛ وقت الرنين الحقيقي للمكالمات الصادرة؛ السجل يحتفظ بآخر 5 أيام ويُحفظ أسرع؛ تنبيه كل دقيقة عند عدم الاتصال.",
     "mandatory":  true
