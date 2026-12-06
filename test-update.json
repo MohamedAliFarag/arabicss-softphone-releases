@@ -4,5 +4,5 @@
     "sha256":  "b0ce1add17ffecd0e6c66b0b87577be68fcee58a6a433eed342e2a951139cd33",
     "notes_en":  "Only one call at a time; Mute sound and Speaker buttons; sound and microphone test; real ring time for dialed calls; History keeps the last 5 days and saves faster; offline reminder every minute.",
     "notes_ar":  "مكالمة واحدة فقط في نفس الوقت؛ زرا كتم الصوت ومكبر الصوت؛ اختبار الصوت والميكروفون؛ وقت الرنين الحقيقي للمكالمات الصادرة؛ السجل يحتفظ بآخر 5 أيام ويُحفظ أسرع؛ تنبيه كل دقيقة عند عدم الاتصال.",
-    "mandatory":  false
+    "mandatory":  true
 }
