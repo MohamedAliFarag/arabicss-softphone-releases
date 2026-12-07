@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.2",
-    "url":  "https://github.com/MohamedAliFarag/arabicss-softphone-releases/releases/download/v1.1.2/ArabicssSoftphone_Setup_1.1.2.exe",
-    "sha256":  "03600970ee391b6a42e4eb34cad7bf8994da46631a64709fdeec49a04895db1d",
-    "notes_en":  "The softphone now keeps a log for technical support.",
-    "notes_ar":  "البرنامج يحتفظ الآن بسجل للدعم الفني.",
+    "version":  "1.1.3",
+    "url":  "https://github.com/MohamedAliFarag/arabicss-softphone-releases/releases/download/v1.1.3/ArabicssSoftphone_Setup_1.1.3.exe",
+    "sha256":  "522ac4f245e8191cff3d8ca4ba16cea58c7e2d60472964b58a7a4c00968fd1e3",
+    "notes_en":  "Clear warning when the headset gives no sound, with a Fix sound button; the softphone keeps a log for technical support.",
+    "notes_ar":  "تنبيه واضح عند عدم وجود صوت في السماعة مع زر إصلاح الصوت؛ البرنامج يحتفظ بسجل للدعم الفني.",
     "mandatory":  true
 }
