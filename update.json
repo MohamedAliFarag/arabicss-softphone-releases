@@ -1,8 +1,8 @@
 {
-  "version": "1.1.1",
-  "url": "https://github.com/MohamedAliFarag/arabicss-softphone-releases/releases/download/v1.1.1/ArabicssSoftphone_Setup_1.1.1.exe",
-  "sha256": "b2fd274914034c72ee646da829371c97c861ed8fa23c9810abf6e2e853bb4b61",
-  "notes_en": "Mute sound and Speaker buttons; sound and microphone test; offline reminder every minute.",
-  "notes_ar": "زرا كتم الصوت ومكبر الصوت؛ اختبار الصوت والميكروفون؛ تنبيه كل دقيقة عند عدم الاتصال.",
-  "mandatory": true
+  "version": "1.1.2",
+  "url": "https://github.com/MohamedAliFarag/arabicss-softphone-releases/releases/download/v1.1.2/ArabicssSoftphone_Setup_1.1.2.exe",
+  "sha256": "414c8e131490b153befc956d9bf2a0db65f0be810e8ef2d08a91ce7c17d5e9b4",
+  "notes_en": "Shows why it is offline; the call stays on screen if the connection drops during a call; warning and Fix button when the speaker or ringing is muted or very low; Reset All on the Accounts page; settings are backed up and repaired automatically; smoother window; log for technical support.",
+  "notes_ar": "يوضح سبب عدم الاتصال؛ تبقى المكالمة ظاهرة إذا انقطع الاتصال أثناءها؛ تنبيه وزر إصلاح عند كتم السماعة أو الرنين أو انخفاضه؛ زر Reset All في صفحة الحسابات؛ نسخ احتياطي وإصلاح تلقائي للإعدادات؛ واجهة أكثر سلاسة؛ سجل للدعم الفني.",
+  "mandatory": false
 }

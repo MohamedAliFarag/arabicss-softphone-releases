@@ -1,8 +1,8 @@
 {
-    "version":  "1.1.2",
-    "url":  "https://github.com/MohamedAliFarag/arabicss-softphone-releases/releases/download/v1.1.2/ArabicssSoftphone_Setup_1.1.2.exe",
-    "sha256":  "03600970ee391b6a42e4eb34cad7bf8994da46631a64709fdeec49a04895db1d",
-    "notes_en":  "The softphone now keeps a log for technical support.",
-    "notes_ar":  "البرنامج يحتفظ الآن بسجل للدعم الفني.",
-    "mandatory":  true
+  "version": "1.1.2",
+  "url": "https://github.com/MohamedAliFarag/arabicss-softphone-releases/releases/download/v1.1.2/ArabicssSoftphone_Setup_1.1.2.exe",
+  "sha256": "414c8e131490b153befc956d9bf2a0db65f0be810e8ef2d08a91ce7c17d5e9b4",
+  "notes_en": "The softphone now keeps a log for technical support.",
+  "notes_ar": "البرنامج يحتفظ الآن بسجل للدعم الفني.",
+  "mandatory": true
 }
