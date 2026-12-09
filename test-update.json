@@ -4,5 +4,5 @@
   "sha256": "414c8e131490b153befc956d9bf2a0db65f0be810e8ef2d08a91ce7c17d5e9b4",
   "notes_en": "The softphone now keeps a log for technical support.",
   "notes_ar": "البرنامج يحتفظ الآن بسجل للدعم الفني.",
-  "mandatory": true
+  "mandatory": false
 }
