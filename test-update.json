@@ -1,8 +1,8 @@
 {
-  "version": "1.2.1",
-  "url": "https://github.com/MohamedAliFarag/arabicss-softphone-releases/releases/download/v1.2.1-test/ArabicssSoftphone_Setup_1.2.1.exe",
-  "sha256": "ab6c4b290564cb4b96878dd97bc023698c985a674434bb0ee4de55ad54ff953a",
-  "notes_en": "Update test (1.2.1).",
-  "notes_ar": "اختبار التحديث (1.2.1).",
+  "version": "1.2.2",
+  "url": "https://github.com/MohamedAliFarag/arabicss-softphone-releases/releases/download/v1.2.2-test/ArabicssSoftphone_Setup_1.2.2.exe",
+  "sha256": "20e4aa240b5dab6e109426d1ab3f34caaad5577224460c7099e4c4ff99aa0bd6",
+  "notes_en": "Update test (1.2.2): keypad button size, right window size at start.",
+  "notes_ar": "اختبار التحديث (1.2.2).",
   "mandatory": false
 }
